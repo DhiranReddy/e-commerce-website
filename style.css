@@ -137,34 +137,126 @@ section{padding:10rem 0;}
 } 
 
 #footer{
-    padding: 5rem 0 2rem 0;
-    background:#333;
+    padding: 6rem 0 0 0;
+    background:#1a1a1a;
     color: #fff;
 }
 
-#footer ul{
-    list-style: none;
+#footer .footer-title{
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #FA804C;
+    margin-bottom: 2rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
 }
 
-#footer ul li a{
+#footer .footer-about{
+    font-size: 1.4rem;
+    color: #bbb;
+    line-height: 1.8;
+    margin-bottom: 2rem;
+}
+
+#footer .footer-contact p{
+    font-size: 1.4rem;
+    color: #ddd;
+    margin: 0.8rem 0;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+#footer .footer-contact i{
+    font-size: 1.5rem;
+    color: #FA804C;
+    width: 2rem;
+}
+
+#footer .footer-links{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+#footer .footer-links li{
+    margin-bottom: 1rem;
+}
+
+#footer .footer-links li a{
     font-family: 'Roboto',sans-serif;
     color: #ddd;
-    font-size:1.5rem;
+    font-size:1.4rem;
     font-weight: 400;
-    margin: .5rem 0;
-    transition: 0.5s ease;
+    transition: 0.3s ease;
     display: inline-block;
 }
-#footer ul li a:hover{
+
+#footer .footer-links li a:hover{
     color: #FA804C;
-}
-#footer .social-links li{
-    float:left;
-}
-#footer .social-links li a{
-    margin: 3rem;
+    transform: translateX(5px);
 }
 
+#footer .footer-divider{
+    border-color: #333;
+    margin: 3rem 0;
+}
+
+#footer .footer-bottom{
+    padding-top: 1rem;
+}
+
+#footer .copyright{
+    font-size: 1.4rem;
+    color: #999;
+    margin: 0;
+}
+
+#footer .social-links{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: flex-end;
+    gap: 1.5rem;
+}
+
+#footer .social-links li a{
+    font-size: 1.6rem;
+    color: #ddd;
+    width: 4rem;
+    height: 4rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #2a2a2a;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+    margin: 0;
+}
+
+#footer .social-links li a:hover{
+    color: #fff;
+    background: #FA804C;
+    transform: translateY(-3px);
+}
+
+@media (max-width: 991.98px) {
+    #footer .social-links{
+        justify-content: center;
+        margin-top: 2rem;
+    }
+    #footer .copyright{
+        text-align: center;
+        margin-bottom: 1rem;
+    }
+    #footer .footer-title{
+        margin-top: 2rem;
+    }
+    #footer .col-lg-4:first-child .footer-title{
+        margin-top: 0;
+    }
+}
 @media (min-width: 768px) and (max-width: 991.98px) { 
     .dark-heiglight,
     .light-heiglight{
