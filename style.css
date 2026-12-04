@@ -8,76 +8,182 @@ body{
 html{font-size:62.5%;}
 a{text-decoration: none;}
 p{
-    color: #565655;
-    font-size:1.5rem;
-    line-height: 1.7;
-}
+      color: #565655;
+      font-size:1.5rem;
+      line-height: 1.7;
+  }
 .logo{
-    font-size: 5rem;
-    font-family:monospace;
-}
-.logo:hover {
-    cursor: default;
-    color:burlywood;
-}
-
-
-.custom-btn{
-    font-family: 'Roboto', sans-serif;
-    font-weight:600;
-    padding:1.5rem 3rem;
-    background-image: linear-gradient(#363dc8,#3d4ff1);
-    display: inline-block;
-    border-radius:.5rem;
-    color: #fff;
-    font-size:1.5rem;
-    transition: .3s ease;
-}
-.custom-btn:hover{
-    color: #fff;
-    background-image: linear-gradient(#363dc8 , #373FCC);
-}
-.fas{font-size:1.5rem;padding-right:.5rem;}
-h1,h2,h3{
-    font-family: 'Bebas Neue', cursive;
-}
-section{padding:10rem 0;}
-.section-head{
-    font-size:5rem;
-    color:#363958;
-}
-
-.light-heiglight{
-    font-size: 7rem;
-    color: #FA804C;
-
-}
-.dark-heiglight{
-    font-size: 7rem;
-    color:black;
-}
-#header{
-    background: white;
-    padding:2rem 0 5rem 0;
-}
-
-#header nav .logo{width:30rem;}
-#header nav .logo img{width:100%;}
-#header nav .icon-bar{
-    font-size:3rem;
-    color:black;
-    margin-right: 3rem;
-}
-
-#header nav .custom-link{
-    font-size:1.5rem;
-    color: #3B3B3B;
-    margin-right: 3rem;
-}
-
-.hero-text-box{
-    margin:7rem 0 0 10rem;
-}
+        font-size: 2.4rem;
+        font-weight: 700;
+        font-family: 'Bebas Neue', cursive;
+        color: #363958;
+        display: flex;
+        align-items: center;
+        gap: 0.8rem;
+        text-decoration: none;
+    }
+  .logo:hover {
+      color: #FA804C;
+  }
+  .logo-icon {
+      font-size: 2.8rem;
+      color: #FA804C;
+      background: linear-gradient(135deg, #FA804C, #FF9F5C);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+  }
+  .logo-text {
+      letter-spacing: 0.1rem;
+  }
+  
+  
+  .custom-btn{
+      font-family: 'Roboto', sans-serif;
+      font-weight:600;
+      padding:1.5rem 3rem;
+      background-image: linear-gradient(#363dc8,#3d4ff1);
+      display: inline-block;
+      border-radius:.5rem;
+      color: #fff;
+      font-size:1.5rem;
+      transition: .3s ease;
+  }
+  .custom-btn:hover{
+      color: #fff;
+      background-image: linear-gradient(#363dc8 , #373FCC);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(54, 61, 200, 0.4);
+  }
+  .fas{font-size:1.5rem;padding-right:.5rem;}
+  h1,h2,h3{
+      font-family: 'Bebas Neue', cursive;
+  }
+  section{padding:10rem 0;}
+  .section-head{
+      font-size:5rem;
+      color:#363958;
+  }
+  
+  .light-highlight{
+      font-size: 7rem;
+      color: #FA804C;
+      font-weight: 400;
+  }
+  .dark-highlight{
+      font-size: 7rem;
+      color: #363958;
+      font-weight: 700;
+  }
+  #header{
+      background: linear-gradient(180deg, rgba(255,255,255,1) 0%, rgba(248, 249, 250, 1) 100%);
+      padding: 1.5rem 0 6rem 0;
+      position: sticky;
+      top: 0;
+      z-index: 1030;
+      box-shadow: 0 2px 20px rgba(0, 0, 0, 0.06);
+      border-bottom: 1px solid rgba(0, 0, 0, 0.04);
+  }
+  
+  #header .navbar {
+      padding: 1rem 0;
+  }
+  
+  #header .navbar-brand {
+      padding: 0;
+  }
+  
+  #header .navbar-nav .nav-link {
+      font-size: 1.5rem;
+      font-weight: 500;
+      color: #3B3B3B !important;
+      margin: 0 1.2rem;
+      padding: 0.5rem 0 !important;
+      position: relative;
+      transition: color 0.3s ease;
+  }
+  
+  #header .navbar-nav .nav-link::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 0;
+      height: 2px;
+      background: linear-gradient(90deg, #363dc8, #FA804C);
+      transition: width 0.3s ease;
+  }
+  
+  #header .navbar-nav .nav-link:hover::after,
+  #header .navbar-nav .nav-link.active::after {
+      width: 100%;
+  }
+  
+  #header .navbar-nav .nav-link:hover,
+  #header .navbar-nav .nav-link.active {
+      color: #363dc8 !important;
+  }
+  
+  #header .btn-header {
+      background: linear-gradient(135deg, #363dc8, #4a54e8);
+      color: #fff !important;
+      padding: 0.8rem 2rem !important;
+      border-radius: 3rem;
+      font-weight: 600;
+      box-shadow: 0 4px 15px rgba(54, 61, 200, 0.3);
+      transition: all 0.3s ease;
+  }
+  
+  #header .btn-header:hover {
+      background: linear-gradient(135deg, #2a30b0, #3a42d0);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(54, 61, 200, 0.4);
+      color: #fff !important;
+  }
+  
+  #header .btn-header::after {
+      display: none;
+  }
+  
+  #header .navbar-toggler {
+      border: none;
+      padding: 0.5rem;
+  }
+  
+  #header .navbar-toggler:focus {
+      box-shadow: none;
+  }
+  
+  #header .navbar-toggler-icon {
+      background-image: none;
+      font-size: 2.4rem;
+      color: #363958;
+  }
+  
+  .hero-image {
+      animation: float 6s ease-in-out infinite;
+  }
+  
+  @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-20px); }
+  }
+  
+  .hero-text-box{
+      margin: 5rem 0 0 0;
+      animation: fadeInUp 0.8s ease-out;
+  }
+  
+  @keyframes fadeInUp {
+      from {
+          opacity: 0;
+          transform: translateY(30px);
+      }
+      to {
+          opacity: 1;
+          transform: translateY(0);
+      }
+  }
 
 #casual .shoes-price,
 #formal .shoes-price{
@@ -166,29 +272,113 @@ section{padding:10rem 0;}
 }
 
 @media (min-width: 768px) and (max-width: 991.98px) { 
-    .dark-heiglight,
-    .light-heiglight{
-        font-size:5rem;
-    }
-    .custom-area{margin: 2rem auto;}
-    .custom-card{
-        margin: 2rem auto;
-        margin-right: 0;
-        
-    }
-    section{padding:5rem 0}
-    
-}
-@media (min-width: 470px) and (max-width: 767.98px) { 
-    .custom-card{
-        margin: 2rem auto;
-    }
-    .custom-area{margin: 2rem auto;}
-    .detail{text-align: center;margin: 2rem auto;}
-    section{padding: 5rem 0;}
-    .section-head{text-align: center;}
- }
-
+      .dark-highlight,
+      .light-highlight{
+          font-size:5rem;
+      }
+      .custom-area{margin: 2rem auto;}
+      .custom-card{
+          margin: 2rem auto;
+          margin-right: 0;
+          
+      }
+      section{padding:5rem 0}
+      
+      #header .navbar-nav .nav-link {
+          margin: 0.5rem 1rem;
+      }
+      
+      #header .hero-text-box {
+          margin: 3rem 0 0 0;
+      }
+      
+      .hero-image {
+          max-width: 80%;
+          margin: 0 auto;
+      }
+      
+  }
+  @media (min-width: 470px) and (max-width: 767.98px) { 
+      .custom-card{
+          margin: 2rem auto;
+      }
+      .custom-area{margin: 2rem auto;}
+      .detail{text-align: center;margin: 2rem auto;}
+      section{padding: 5rem 0;}
+      .section-head{text-align: center;}
+      
+      #header .navbar-nav .nav-link {
+          margin: 0.5rem 1rem;
+          text-align: center;
+      }
+      
+      #header .btn-header {
+          margin: 1rem auto 0;
+          display: inline-block;
+      }
+      
+      #header .hero-text-box {
+          margin: 3rem 0 0 0;
+          text-align: center;
+      }
+      
+      .hero-image {
+          max-width: 80%;
+          margin: 0 auto 2rem;
+          display: block;
+      }
+      
+      .light-highlight,
+      .dark-highlight {
+          font-size: 5rem;
+      }
+      
+  }
+  @media (max-width: 469.98px) {
+      .light-highlight,
+      .dark-highlight {
+          font-size: 4rem;
+      }
+      
+      #header {
+          padding: 1rem 0 4rem 0;
+      }
+      
+      #header .logo-text {
+          font-size: 2rem;
+      }
+      
+      #header .logo-icon {
+          font-size: 2.4rem;
+      }
+      
+      #header .navbar-nav .nav-link {
+          margin: 0.5rem 1rem;
+          text-align: center;
+      }
+      
+      #header .btn-header {
+          margin: 1rem auto 0;
+          display: inline-block;
+          padding: 0.6rem 1.5rem !important;
+      }
+      
+      #header .hero-text-box {
+          margin: 2rem 0 0 0;
+          text-align: center;
+      }
+      
+      .hero-image {
+          max-width: 90%;
+          margin: 0 auto 2rem;
+          display: block;
+      }
+      
+      .custom-btn {
+          padding: 1.2rem 2.5rem;
+          font-size: 1.4rem;
+      }
+  }
  .h3::backdrop{
     text-align: center;
  }
