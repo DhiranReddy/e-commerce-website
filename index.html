@@ -13,20 +13,22 @@
 </head>
 <body>
 <header id="header">
-        <nav class="navbar navbar-expand-md">
+        <nav class="navbar navbar-expand-lg">
             <div class="container">
-              <nav class="logo">SnapKart</nav>
-            </a>
+              <a class="navbar-brand logo" href="#">
+                <span class="logo-icon"><i class="fas fa-shoe-prints"></i></span>
+                <span class="logo-text">SnapKart</span>
+              </a>
               <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"><i class="fas fa-bars icon-bar"></i></span>
               </button>
               <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav ml-auto" style="margin-left:auto;">
+                <ul class="navbar-nav ms-auto me-4">
                   <li class="nav-item">
-                    <a class="nav-link active custom-link" aria-current="page" href="#">Home</a>
+                    <a class="nav-link custom-link active" aria-current="page" href="#">Home</a>
                   </li>
                   <li class="nav-item">
-                    <a class="nav-link custom-link" href="#casual">Causal Shoes</a>
+                    <a class="nav-link custom-link" href="#casual">Casual Shoes</a>
                   </li>
                   <li class="nav-item">
                     <a class="nav-link custom-link" href="#formal">Formal Shoes</a>
@@ -35,13 +37,25 @@
                     <a class="nav-link custom-link" href="#support">About</a>
                   </li>
                 </ul>
+                <div class="header-actions d-flex align-items-center gap-3">
+                  <a href="#" class="header-action-btn search-btn" aria-label="Search">
+                    <i class="fas fa-search"></i>
+                  </a>
+                  <a href="#" class="header-action-btn cart-btn" aria-label="Shopping Cart">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                  </a>
+                  <a href="#" class="header-action-btn user-btn" aria-label="User Account">
+                    <i class="fas fa-user"></i>
+                  </a>
+                </div>
               </div>
             </div>
           </nav>
           <div class="container">
-            <div class="row mt-5">
+            <div class="row mt-5 align-items-center">
               <div class="col-lg-6 col-md-6">
-                <img class="img-fluid" src="img/1.png" alt="">
+                <img class="img-fluid" src="img/1.png" alt="Nike Infinity Run 5">
               </div>
               <div class="col-lg-6 col-md-6">
                 <div class="hero-text-box">
@@ -53,7 +67,7 @@
               </div>
             </div>
           </div>
-</header>
+  </header>
 <section id="casual">
   <div class="container">
     <div class="row">
