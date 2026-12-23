@@ -13,46 +13,107 @@
 </head>
 <body>
 <header id="header">
-        <nav class="navbar navbar-expand-md">
-            <div class="container">
-              <nav class="logo">SnapKart</nav>
-            </a>
-              <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"><i class="fas fa-bars icon-bar"></i></span>
-              </button>
-              <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav ml-auto" style="margin-left:auto;">
-                  <li class="nav-item">
-                    <a class="nav-link active custom-link" aria-current="page" href="#">Home</a>
-                  </li>
-                  <li class="nav-item">
-                    <a class="nav-link custom-link" href="#casual">Causal Shoes</a>
-                  </li>
-                  <li class="nav-item">
-                    <a class="nav-link custom-link" href="#formal">Formal Shoes</a>
-                  </li>
-                  <li class="nav-item">
-                    <a class="nav-link custom-link" href="#support">About</a>
-                  </li>
-                </ul>
-              </div>
-            </div>
-          </nav>
-          <div class="container">
-            <div class="row mt-5">
-              <div class="col-lg-6 col-md-6">
-                <img class="img-fluid" src="img/1.png" alt="">
-              </div>
-              <div class="col-lg-6 col-md-6">
-                <div class="hero-text-box">
-                    <h1 class="light-heiglight">Nike</h1>
-                    <h1 class="dark-heiglight">Infinity Run 5</h1>
-                    <p>Best Sports Shoe in the market with Super Light Cushion Control </br> and Utmost Comfort</p>
-                    <a href="#" class="custom-btn"><i class="fas fa-shopping-cart"></i> BUY NOW</a>
+    <nav class="navbar navbar-expand-lg fixed-top" role="navigation" aria-label="Main navigation">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="#" aria-label="SnapKart Home">
+                <div class="logo-icon me-2" aria-hidden="true">
+                    <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="36" height="36" rx="8" fill="url(#logoGradient)"/>
+                        <path d="M10 22L16 14L22 22M10 22L16 28L22 22" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        <defs>
+                            <linearGradient id="logoGradient" x1="0" y1="0" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+                                <stop offset="0%" stop-color="#363dc8"/>
+                                <stop offset="100%" stop-color="#3d4ff1"/>
+                            </linearGradient>
+                        </defs>
+                    </svg>
                 </div>
-              </div>
+                <span class="logo-text">SnapKart</span>
+            </a>
+            
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon">
+                    <i class="fas fa-bars icon-bar"></i>
+                </span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link custom-link active" aria-current="page" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link custom-link" href="#casual">Casual Shoes</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link custom-link" href="#formal">Formal Shoes</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link custom-link" href="#support">About</a>
+                    </li>
+                </ul>
+                
+                <div class="d-flex align-items-center gap-3">
+                    <div class="search-box d-none d-md-flex position-relative">
+                        <input type="search" class="form-control search-input" placeholder="Search products..." aria-label="Search products" autocomplete="off">
+                        <button class="search-btn" type="button" aria-label="Search">
+                            <i class="fas fa-search"></i>
+                        </button>
+                    </div>
+                    
+                    <a href="#" class="header-action" aria-label="User account" title="My Account">
+                        <i class="fas fa-user"></i>
+                        <span class="action-badge" aria-hidden="true">0</span>
+                    </a>
+                    
+                    <a href="#" class="header-action" aria-label="Shopping cart" title="Cart">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="action-badge cart-count" aria-hidden="true">0</span>
+                    </a>
+                </div>
             </div>
-          </div>
+        </div>
+    </nav>
+    
+    <div class="hero-section" aria-labelledby="hero-title">
+        <div class="container">
+            <div class="row align-items-center min-vh-100">
+                <div class="col-lg-6 col-md-12">
+                    <div class="hero-image" aria-hidden="true">
+                        <img class="img-fluid" src="img/1.png" alt="Nike Infinity Run 5 running shoes">
+                    </div>
+                </div>
+                <div class="col-lg-6 col-md-12">
+                    <div class="hero-content">
+                        <span class="hero-badge">New Collection 2024</span>
+                        <h1 id="hero-title" class="hero-heading">
+                            <span class="light-highlight">Nike</span>
+                            <span class="dark-highlight">Infinity Run 5</span>
+                        </h1>
+                        <p class="hero-description">Best Sports Shoe in the market with Super Light Cushion Control and Utmost Comfort</p>
+                        <div class="hero-actions">
+                            <a href="#" class="custom-btn btn-primary"><i class="fas fa-shopping-cart me-2"></i> BUY NOW</a>
+                            <a href="#casual" class="custom-btn btn-secondary">Explore Collection</a>
+                        </div>
+                        <div class="hero-stats">
+                            <div class="stat">
+                                <span class="stat-number">4.9</span>
+                                <span class="stat-label">Rating</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number">2K+</span>
+                                <span class="stat-label">Reviews</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number">Free</span>
+                                <span class="stat-label">Shipping</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
 </header>
 <section id="casual">
   <div class="container">
